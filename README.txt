@@ -77,8 +77,6 @@ CheckMath is actively being developed, with new mechanics, fixes and improvement
 
 ## 👨‍💻 Developer
 
-Created by **MadeByNewton**.
-
 Started as a project made out of boredom. Somehow, it became a full-blown game development project.
 
 ---
